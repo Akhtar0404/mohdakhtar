@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohd Akhtar | Premium Android & Web3 Developer Portfolio</title>
+  <meta name="description"
+    content="Explore the portfolio of Mohd Akhtar, a professional Android App Developer and Web3 Engineer. Check out live apps on Google Play, and contact for custom Flutter, Web3, or full-stack projects." />
+
+  <!-- Icons and Fonts -->
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Analytics Scripts Preserved -->
+  <script defer data-domain="mohdakhtar.tiiny.site" src="https://analytics.tiiny.site/js/plausible.js"></script>
+  <script type="text/javascript" src="https://tiiny.host/ad-script.js"></script>
+</head>
+
+<body>
+  <!-- Background glows for ambient design -->
+  <div class="ambient-glows">
+    <div class="glow-1"></div>
+    <div class="glow-2"></div>
+    <div class="glow-3"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo" id="navLogo">
+        <i class="ri-code-s-slash-line"></i> Akhtar
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <i class="ri-menu-line"></i>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="section">
+      <div class="container hero-grid">
+        <div class="hero-content scroll-animate">
+          <span class="hero-tag">Android & Web3 Engineer</span>
+          <h1 class="hero-title">I'm <span>Mohd Akhtar</span></h1>
+          <div class="hero-typed">
+            <span id="typed-text"></span><span class="typed-cursor">|</span>
+          </div>
+          <p class="hero-desc">
+            I am a specialized developer building high-performance, offline-first mobile applications for
+            Android/Flutter and clean, decentralized Web3 solutions. Check out my published applications on Google Play.
+          </p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary hire-me-btn" id="heroHireMeBtn">
+              Hire Me <i class="ri-arrow-right-line"></i>
+            </button>
+            <button class="btn btn-secondary portfolio-btn" id="heroPortfolioBtn">
+              View Projects <i class="ri-grid-fill"></i>
+            </button>
+          </div>
+        </div>
+        <div class="hero-image-wrapper scroll-animate">
+          <div class="hero-image-glow"></div>
+          <div class="hero-image-frame">
+            <img src="profile-pic.png" alt="Mohd Akhtar Profile Picture" id="heroProfileImg" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title" id="aboutTitle">About Me</h2>
+        <p class="section-subtitle">A brief overview of my development background and experience.</p>
+        <div class="about-grid">
+          <div class="about-text scroll-animate">
+            <h3>Creating High-Performance Apps</h3>
+            <p>
+              I am a passionate software developer who loves bridging the gap between mobile utility and decentralized
+              systems. I design apps with a focus on seamless user experiences, offline-first data engines, and clean
+              user interfaces.
+            </p>
+            <p>
+              With over three years of coding experience in Flutter, Dart, Java, and Web technologies, I specialize in
+              crafting mobile applications that stand out on Google Play and Web3 DApps that connect securely with smart
+              contracts.
+            </p>
+          </div>
+          <div class="about-stats scroll-animate">
+            <div class="stat-card glass">
+              <h4 id="statApps">5+</h4>
+              <p>Live Play Store Apps</p>
+            </div>
+            <div class="stat-card glass">
+              <h4 id="statRating">4.8★</h4>
+              <p>Average User Rating</p>
+            </div>
+            <div class="stat-card glass">
+              <h4 id="statExperience">3+</h4>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat-card glass">
+              <h4 id="statSatisfaction">100%</h4>
+              <p>Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title" id="projectsTitle">Featured Work</h2>
+        <p class="section-subtitle">Browse my live Android applications and active blockchain & web projects.</p>
+
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all" id="filterAll">All Projects</button>
+          <button class="filter-btn" data-filter="android" id="filterAndroid">Android Apps</button>
+          <button class="filter-btn" data-filter="web3" id="filterWeb3">Web & Web3</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Cricket King -->
+          <div class="project-card glass glass-hover scroll-animate" data-category="android" id="projectCricketKing">
+            <div class="project-thumbnail">
+              <i class="ri-shake-hands-fill thumbnail-icon"></i>
+              <img
+                src="https://play-lh.googleusercontent.com/LQEOiI2FfA9QGL0w3bZMrLizpVhUj5yGWVw1j--XpHi1HPEy3CqAEVFaRmpWp4UbVMKtyleqQZDHXqsCFBJYokc"
+                alt="Cricket King Icon" class="project-app-icon" />
+            </div>
+            <div class="project-body">
+              <span class="project-category">Android App / Live</span>
+              <h3>Cricket King: Scorer</h3>
+              <p>Premium offline cricket scoring app designed for local grounds. Features Win Probability graphs,
+                Manhattan charts, and built-in DLS calculator.</p>
+              <div class="project-tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">DLS Calc</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-secondary" data-open-dialog="dialog-cricketking" id="btnDetailsCricketKing">
+                View Details <i class="ri-information-line"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 2: Noble Quran -->
+          <div class="project-card glass glass-hover scroll-animate" data-category="android" id="projectNobleQuran">
+            <div class="project-thumbnail">
+              <i class="ri-book-open-fill thumbnail-icon"></i>
+              <img
+                src="https://play-lh.googleusercontent.com/pMR6D0ZQoGQLcY607LFJe1FVe6DaU4Y1uv-Vhe3dGQaH8t4NecArQp6Mzd1xM8c6UeSnxxm8ZjsV_mKST3Ok"
+                alt="Noble Quran Icon" class="project-app-icon" />
+            </div>
+            <div class="project-body">
+              <span class="project-category">Android App / Live</span>
+              <h3>Noble Quran: Learn</h3>
+              <p>Beautiful Quranic vocabulary app using a spaced-repetition flashcard system, audio recitations,
+                bookmarking, and emerald-gold interface.</p>
+              <div class="project-tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Audio player</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-secondary" data-open-dialog="dialog-noblequran" id="btnDetailsNobleQuran">
+                View Details <i class="ri-information-line"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 3: BillEasy -->
+          <div class="project-card glass glass-hover scroll-animate" data-category="android" id="projectBillEasy">
+            <div class="project-thumbnail">
+              <i class="ri-bill-fill thumbnail-icon"></i>
+              <img
+                src="https://play-lh.googleusercontent.com/_FX2wT6V52VRrPxMb7Yf3e0vTjetH2jFphpwk75UNZxdHCG_exQLQrAlE_VTfJra6AFQfqg4xfOi4Uk7lGGI978"
+                alt="BillEasy Icon" class="project-app-icon" />
+            </div>
+            <div class="project-body">
+              <span class="project-category">Android App / Live</span>
+              <h3>BillEasy: Shop Manager</h3>
+              <p>Offline billing, GST invoice maker, customer credit manager, and inventory database tool with secure
+                Google Drive cloud backup integration.</p>
+              <div class="project-tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">Drive API</span>
+                <span class="tag">SQLite</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-secondary" data-open-dialog="dialog-billeasy" id="btnDetailsBillEasy">
+                View Details <i class="ri-information-line"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 4: Jelly Slice -->
+          <div class="project-card glass glass-hover scroll-animate" data-category="android" id="projectJellySlice">
+            <div class="project-thumbnail">
+              <i class="ri-gamepad-fill thumbnail-icon"></i>
+              <img
+                src="https://play-lh.googleusercontent.com/ke6kYLOsJxp2OLe55VG2bBGNAAoVEiFYplsFpPN4YUWzRfrfvoS_xdSGI5TXljIeq4S02qp4lSl8DmwpiSVNIg"
+                alt="Jelly Slice Icon" class="project-app-icon" />
+            </div>
+            <div class="project-body">
+              <span class="project-category">Android Game / Live</span>
+              <h3>Jelly Slice: ASMR</h3>
+              <p>Satisfying 3D physics slicing puzzle game with neon visual effects, wobbly slime mechanics, golden
+                voxels, haptic triggers, and time freeze blocks.</p>
+              <div class="project-tags">
+                <span class="tag">Unity 3D</span>
+                <span class="tag">C#</span>
+                <span class="tag">ASMR Physics</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-secondary" data-open-dialog="dialog-jellyslice" id="btnDetailsJellySlice">
+                View Details <i class="ri-information-line"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 5: Germany InDeutsch Vision -->
+          <div class="project-card glass glass-hover scroll-animate" data-category="android" id="projectInDeutsch">
+            <div class="project-thumbnail">
+              <i class="ri-global-fill thumbnail-icon"></i>
+              <img
+                src="https://play-lh.googleusercontent.com/qIJwzcwFdADPGg9fClQmVP7kWnRF-seWrg3v5-ALNlYfpbTV-Kfddg9T3QglqfyHDZ3QZvCsoON7s1cAURPnCg"
+                alt="Germany InDeutsch Vision Icon" class="project-app-icon" />
+            </div>
+            <div class="project-body">
+              <span class="project-category">Android App / Live</span>
+              <h3>Germany InDeutsch</h3>
+              <p>Complete guide to Ausbildung programs in Germany paired with a high-end neon German A1 vocabulary
+                builder flashcard engine.</p>
+              <div class="project-tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">TTS Engine</span>
+                <span class="tag">Lottie</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-secondary" data-open-dialog="dialog-indeutsch" id="btnDetailsInDeutsch">
+                View Details <i class="ri-information-line"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 6: Monthly Payments -->
+          <div class="project-card glass glass-hover scroll-animate" data-category="android"
+            id="projectMonthlyPayments">
+            <div class="project-thumbnail">
+              <i class="ri-wallet-3-fill thumbnail-icon" style="color: var(--secondary); opacity: 0.3;"></i>
+              <div class="project-app-icon"
+                style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);">
+                <i class="ri-calendar-todo-fill" style="font-size: 2.2rem; color: white;"></i>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Featured / In-Development</span>
+              <h3>Monthly Payments</h3>
+              <p>Recurring billing planner and subscription tracker. Allows users to record payouts, track dues, monitor
+                member shares, and export invoices.</p>
+              <div class="project-tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">AdMob</span>
+                <span class="tag">Export PDFs</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-secondary" data-open-dialog="dialog-monthlypayments"
+                id="btnDetailsMonthlyPayments">
+                View Details <i class="ri-information-line"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 7: Ethereum Bank -->
+          <div class="project-card glass glass-hover scroll-animate" data-category="web3" id="projectEthereumBank">
+            <div class="project-thumbnail">
+              <i class="ri-coins-line thumbnail-icon" style="color: var(--secondary); opacity: 0.3;"></i>
+              <div class="project-app-icon"
+                style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);">
+                <i class="ri-bank-line" style="font-size: 2.2rem; color: white;"></i>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Web3 DApp / Live</span>
+              <h3>Ethereum Bank</h3>
+              <p>Decentralized banking portal enabling users to securely deposit, withdraw, and transfer Ether on smart contracts. Built using HTML, CSS, JavaScript, and Ethers.js.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5/CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Ethers.js</span>
+                <span class="tag">Solidity</span>
+                <span class="tag">Smart Contracts</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-secondary" data-open-dialog="dialog-ethbank" id="btnDetailsEthBank">
+                View Details <i class="ri-information-line"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 8: Paint Canvas Application -->
+          <div class="project-card glass glass-hover scroll-animate" data-category="web3" id="projectPaintApp">
+            <div class="project-thumbnail">
+              <i class="ri-palette-line thumbnail-icon" style="color: var(--primary); opacity: 0.3;"></i>
+              <div class="project-app-icon"
+                style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #f43f5e 0%, var(--secondary) 100%);">
+                <i class="ri-brush-line" style="font-size: 2.2rem; color: white;"></i>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Web Project / Live</span>
+              <h3>Paint Application</h3>
+              <p>Interactive vector drawing board with custom brushes, thickness selectors, fill colors, and a full LocalStorage-backed save/restore canvas state system.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5 Canvas</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Vanilla JS</span>
+                <span class="tag">LocalStorage</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-secondary" data-open-dialog="dialog-paintapp" id="btnDetailsPaintApp">
+                View Details <i class="ri-information-line"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title" id="skillsTitle">Skills & Technologies</h2>
+        <p class="section-subtitle">A detailed breakdown of my coding stack, frameworks, and databases.</p>
+
+        <div class="skills-grid">
+          <!-- Languages Category -->
+          <div class="skill-category glass scroll-animate" id="skillsLang">
+            <div class="skill-category-header">
+              <i class="ri-braces-line"></i>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">Dart / Flutter</span><span class="skill-pct">92%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.92);"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">JavaScript (ES6+)</span><span
+                    class="skill-pct">85%</span></div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.85);"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">Java</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.80);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile Category -->
+          <div class="skill-category glass scroll-animate" id="skillsMobile">
+            <div class="skill-category-header">
+              <i class="ri-smartphone-line"></i>
+              <h3>Mobile Dev</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">Flutter Engine</span><span class="skill-pct">95%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.95);"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">Android SDK</span><span class="skill-pct">82%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.82);"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">State Management</span><span
+                    class="skill-pct">90%</span></div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.90);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web & Web3 Category -->
+          <div class="skill-category glass scroll-animate" id="skillsWeb3">
+            <div class="skill-category-header">
+              <i class="ri-global-line"></i>
+              <h3>Web & Web3</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">HTML5 / CSS3 / JS</span><span
+                    class="skill-pct">88%</span></div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.88);"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">Web3.js / Ethers.js</span><span
+                    class="skill-pct">78%</span></div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.78);"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">Smart Contracts</span><span
+                    class="skill-pct">75%</span></div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.75);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases & Tools Category -->
+          <div class="skill-category glass scroll-animate" id="skillsTools">
+            <div class="skill-category-header">
+              <i class="ri-database-2-line"></i>
+              <h3>Storage & Tools</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">SQLite / Room</span><span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.90);"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">Google Drive Sync</span><span
+                    class="skill-pct">85%</span></div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.85);"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span class="skill-name">Git / GitHub</span><span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="transform: scaleX(0.85);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume / Experience Section -->
+    <section id="resume" class="section">
+      <div class="container">
+        <h2 class="section-title" id="resumeTitle">Resume</h2>
+        <p class="section-subtitle">A review of my career experience and professional timeline.</p>
+
+        <div class="experience-layout">
+          <!-- Timeline -->
+          <div class="timeline scroll-animate" id="experienceTimeline">
+            <!-- Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-date">2023 - Present</span>
+              <h3 class="timeline-title">Flutter & Android App Developer</h3>
+              <h4 class="timeline-company">Indie Developer / Freelance</h4>
+              <p class="timeline-desc">
+                Designed, built, and launched 5 mobile utility and ASMR game applications on the Google Play Store.
+                Built robust offline architectures using SQLite, implemented automatic backup mechanisms via Google
+                APIs, and designed immersive, modern UIs.
+              </p>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-date">2021 - 2023</span>
+              <h3 class="timeline-title">Web3 & Web Developer</h3>
+              <h4 class="timeline-company">Software Projects</h4>
+              <p class="timeline-desc">
+                Built decentralized web portals (DApps) and connected them with Solidity smart contracts using Web3.js
+                and Ethers.js. Created clean front-ends using HTML5, modern CSS, and JavaScript.
+              </p>
+            </div>
+          </div>
+
+          <!-- Download resume card -->
+          <div class="resume-download-card glass scroll-animate" id="resumeDownloadCard">
+            <i class="ri-file-pdf-2-line resume-icon"></i>
+            <h3>Professional Resume</h3>
+            <p>Download my comprehensive resume PDF containing detailed technical experience, education, and
+              credentials.</p>
+            <button class="btn btn-primary" id="resumebtn">
+              Download Resume <i class="ri-download-cloud-line"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title" id="contactTitle">Contact Me</h2>
+        <p class="section-subtitle">Let's discuss details about custom app development or Web3 opportunities.</p>
+
+        <div class="contact-layout">
+          <div class="contact-info scroll-animate" id="contactDetailsGrid">
+            <h3>Let's build something together</h3>
+            <p>
+              Whether you have an idea for a custom Android application, want to explore hiring me for
+              full-time/contract work, or need help setting up a Web3 portal, feel free to reach out. I am highly
+              responsive.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon"><i class="ri-whatsapp-line"></i></div>
+                <div class="contact-detail-text">
+                  <h4>WhatsApp</h4>
+                  <p>+91 7860188716</p>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon"><i class="ri-mail-send-line"></i></div>
+                <div class="contact-detail-text">
+                  <h4>Email Address</h4>
+                  <p>enchhi4@gmail.com</p>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon"><i class="ri-map-pin-line"></i></div>
+                <div class="contact-detail-text">
+                  <h4>Location</h4>
+                  <p>India (Open to Remote)</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://play.google.com/store/apps/dev?id=6057327106653722327" target="_blank" class="btn-icon"
+                aria-label="Akhtar's Google Play Store Developer Profile">
+                <i class="ri-google-play-line"></i>
+              </a>
+              <a href="https://github.com" target="_blank" class="btn-icon" aria-label="GitHub Profile">
+                <i class="ri-github-fill"></i>
+              </a>
+              <a href="https://linkedin.com" target="_blank" class="btn-icon" aria-label="LinkedIn Profile">
+                <i class="ri-linkedin-fill"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact form -->
+          <div class="contact-form-wrapper glass scroll-animate" id="contactFormWrapper">
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <label for="form-name">Full Name</label>
+                <input type="text" id="form-name" placeholder="John Doe" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" placeholder="Project Discussion" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" placeholder="Describe your proposal..." class="form-control"
+                  required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary contact_btn" id="contactSubmitBtn">
+                Send on WhatsApp <i class="ri-whatsapp-line"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Mohd Akhtar. All rights reserved. Designed for Google Play & Web3 excellence.</p>
+    </div>
+  </footer>
+
+  <!-- Native Project Dialog Modals -->
+
+  <!-- Dialog 1: Cricket King -->
+  <dialog id="dialog-cricketking" class="glass">
+    <div class="dialog-content">
+      <button class="dialog-close" data-close-dialog="dialog-cricketking" aria-label="Close details dialog">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="dialog-header">
+        <img
+          src="https://play-lh.googleusercontent.com/LQEOiI2FfA9QGL0w3bZMrLizpVhUj5yGWVw1j--XpHi1HPEy3CqAEVFaRmpWp4UbVMKtyleqQZDHXqsCFBJYokc"
+          alt="Cricket King Icon" class="dialog-app-icon" />
+        <div class="dialog-header-text">
+          <h3>Cricket King</h3>
+          <span class="project-category">Android App / Live</span>
+        </div>
+      </div>
+      <div class="dialog-body">
+        <div>
+          <h4>Overview</h4>
+          <p>
+            Take control of your cricket matches like an ICC Match Referee! Cricket King is the ultimate, offline-first
+            cricket scoring app designed for local clubs, tournament organizers, and passionate scorers.
+          </p>
+        </div>
+        <div>
+          <h4>Key Features</h4>
+          <ul class="dialog-features">
+            <li><strong>100% Offline-First scoring:</strong> Record ball-by-ball matches in remote locations, village
+              grounds, or indoor facilities securely.</li>
+            <li><strong>Accurate Cricket Laws:</strong> Engine strictly aligned with MCC rules for Wickets, extras, and
+              strike rotations.</li>
+            <li><strong>ICC-Aligned DLS Calculator:</strong> Instantly compute Duckworth-Lewis-Stern targets and par
+              scores for rain-interrupted T20/ODIs.</li>
+            <li><strong>Pro-Level Match Analytics:</strong> Win probability progression curves, Manhattan graphs, and
+              milestone trackers.</li>
+            <li><strong>Export Tool:</strong> Save print-ready PDF scorecards or raw ball-by-ball CSV databases to share
+              via WhatsApp.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Tech Stack</h4>
+          <div class="project-tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            <span class="tag">SQLite Database</span>
+            <span class="tag">DLS Engine</span>
+            <span class="tag">PDF/CSV Exporter</span>
+          </div>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.cricketking.cricket_king" target="_blank"
+          class="btn btn-primary">
+          Download on Google Play <i class="ri-google-play-line"></i>
+        </a>
+        <button class="btn btn-secondary" data-close-dialog="dialog-cricketking">Close Details</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dialog 2: Noble Quran -->
+  <dialog id="dialog-noblequran" class="glass">
+    <div class="dialog-content">
+      <button class="dialog-close" data-close-dialog="dialog-noblequran" aria-label="Close details dialog">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="dialog-header">
+        <img
+          src="https://play-lh.googleusercontent.com/pMR6D0ZQoGQLcY607LFJe1FVe6DaU4Y1uv-Vhe3dGQaH8t4NecArQp6Mzd1xM8c6UeSnxxm8ZjsV_mKST3Ok"
+          alt="Noble Quran Icon" class="dialog-app-icon" />
+        <div class="dialog-header-text">
+          <h3>Noble Quran</h3>
+          <span class="project-category">Android App / Live</span>
+        </div>
+      </div>
+      <div class="dialog-body">
+        <div>
+          <h4>Overview</h4>
+          <p>
+            Experience the Holy Quran with a premium, focused, and distraction-free interface. The Noble Quran app helps
+            users read, listen, and learn Quranic vocabulary seamlessly.
+          </p>
+        </div>
+        <div>
+          <h4>Key Features</h4>
+          <ul class="dialog-features">
+            <li><strong>Uthmanic Script:</strong> Crystal clear Arabic text rendering.</li>
+            <li><strong>Dark Mode Aesthetic:</strong> Stunning Emerald & Gold theme optimized for late-night reading.
+            </li>
+            <li><strong>Immersive Audio Recitations:</strong> Stream or download background audio from world-renowned
+              Qaris with verse-by-verse highlighting.</li>
+            <li><strong>Vocabulary Flashcards:</strong> Smart spaced-repetition flashcards to master the most frequent
+              Quranic words.</li>
+            <li><strong>Smart Tools:</strong> Organizable bookmarks, Juz navigation, and multilingual translations
+              (English, Hindi, Urdu, etc.).</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Tech Stack</h4>
+          <div class="project-tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            <span class="tag">SQLite Database</span>
+            <span class="tag">Audio Stream Cache</span>
+            <span class="tag">Spaced Repetition Algorithm</span>
+          </div>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <a href="https://play.google.com/store/apps/details?id=nobel.quran.ma" target="_blank" class="btn btn-primary">
+          Download on Google Play <i class="ri-google-play-line"></i>
+        </a>
+        <button class="btn btn-secondary" data-close-dialog="dialog-noblequran">Close Details</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dialog 3: BillEasy -->
+  <dialog id="dialog-billeasy" class="glass">
+    <div class="dialog-content">
+      <button class="dialog-close" data-close-dialog="dialog-billeasy" aria-label="Close details dialog">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="dialog-header">
+        <img
+          src="https://play-lh.googleusercontent.com/_FX2wT6V52VRrPxMb7Yf3e0vTjetH2jFphpwk75UNZxdHCG_exQLQrAlE_VTfJra6AFQfqg4xfOi4Uk7lGGI978"
+          alt="BillEasy Icon" class="dialog-app-icon" />
+        <div class="dialog-header-text">
+          <h3>BillEasy: Shop Manager</h3>
+          <span class="project-category">Android App / Live</span>
+        </div>
+      </div>
+      <div class="dialog-body">
+        <div>
+          <h4>Overview</h4>
+          <p>
+            An all-in-one inventory database and GST-compliant invoicing application designed specifically for retail
+            and small business owners. Works completely offline with optional Google Drive backup sync.
+          </p>
+        </div>
+        <div>
+          <h4>Key Features</h4>
+          <ul class="dialog-features">
+            <li><strong>Smart Inventory:</strong> Add products with SKUs, barcode-lookup scanners, and stock threshold
+              triggers.</li>
+            <li><strong>Billing & Invoices:</strong> GST-compliant billing in seconds, with item-wise discount
+              management.</li>
+            <li><strong>Customer Credit Ledger:</strong> Track credit histories and due dates.</li>
+            <li><strong>Automatic Drive Sync:</strong> Connect to Google Drive to back up or restore inventory
+              databases.</li>
+            <li><strong>Daily Profit Dashboard:</strong> Real-time charts summarizing daily and monthly sales, cost
+              margins, and expense categories.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Tech Stack</h4>
+          <div class="project-tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Google Drive API</span>
+            <span class="tag">Barcode Scanner SDK</span>
+          </div>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.billeasy.app" target="_blank"
+          class="btn btn-primary">
+          Download on Google Play <i class="ri-google-play-line"></i>
+        </a>
+        <button class="btn btn-secondary" data-close-dialog="dialog-billeasy">Close Details</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dialog 4: Jelly Slice -->
+  <dialog id="dialog-jellyslice" class="glass">
+    <div class="dialog-content">
+      <button class="dialog-close" data-close-dialog="dialog-jellyslice" aria-label="Close details dialog">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="dialog-header">
+        <img
+          src="https://play-lh.googleusercontent.com/ke6kYLOsJxp2OLe55VG2bBGNAAoVEiFYplsFpPN4YUWzRfrfvoS_xdSGI5TXljIeq4S02qp4lSl8DmwpiSVNIg"
+          alt="Jelly Slice Icon" class="dialog-app-icon" />
+        <div class="dialog-header-text">
+          <h3>Jelly Slice: ASMR</h3>
+          <span class="project-category">Casual Game / Live</span>
+        </div>
+      </div>
+      <div class="dialog-body">
+        <div>
+          <h4>Overview</h4>
+          <p>
+            An oddly satisfying 3D ASMR game where players carve, slice, and dice wobbly jelly shapes. Built for stress
+            relief with realistic audio and particle physics.
+          </p>
+        </div>
+        <div>
+          <h4>Key Features</h4>
+          <ul class="dialog-features">
+            <li><strong>ASMR Audio:</strong> High-definition sound effects of slicing soft soap, crunchy ice, and gooey
+              slime.</li>
+            <li><strong>Physics Sandbox:</strong> Realistic wobbly physics debris and particle sparks.</li>
+            <li><strong>Power-Ups:</strong> Earn coins with Golden Voxels, extend limits with Time Freeze clocks, and
+              trigger combos to enter Fever Mode.</li>
+            <li><strong>Sleek Neon Theme:</strong> Vibrant neon materials, dark backgrounds, and smooth 60 FPS
+              performance.</li>
+            <li><strong>Haptic Loops:</strong> Immersive physical rumble feedback mapped to cutting force.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Tech Stack</h4>
+          <div class="project-tags">
+            <span class="tag">Unity 3D</span>
+            <span class="tag">C# Coding</span>
+            <span class="tag">ASMR Sound Design</span>
+            <span class="tag">Debris Physics Engine</span>
+            <span class="tag">Haptics SDK</span>
+          </div>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.gaming.jellyslice" target="_blank"
+          class="btn btn-primary">
+          Download on Google Play <i class="ri-google-play-line"></i>
+        </a>
+        <button class="btn btn-secondary" data-close-dialog="dialog-jellyslice">Close Details</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dialog 5: Germany InDeutsch Vision -->
+  <dialog id="dialog-indeutsch" class="glass">
+    <div class="dialog-content">
+      <button class="dialog-close" data-close-dialog="dialog-indeutsch" aria-label="Close details dialog">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="dialog-header">
+        <img
+          src="https://play-lh.googleusercontent.com/qIJwzcwFdADPGg9fClQmVP7kWnRF-seWrg3v5-ALNlYfpbTV-Kfddg9T3QglqfyHDZ3QZvCsoON7s1cAURPnCg"
+          alt="Germany InDeutsch Vision Icon" class="dialog-app-icon" />
+        <div class="dialog-header-text">
+          <h3>Germany InDeutsch</h3>
+          <span class="project-category">Android App / Live</span>
+        </div>
+      </div>
+      <div class="dialog-body">
+        <div>
+          <h4>Overview</h4>
+          <p>
+            A complete vocational Ausbildung guide for moving to Germany coupled with a specialized German language A1
+            vocabulary builder application using neon cards and text-to-speech feedback.
+          </p>
+        </div>
+        <div>
+          <h4>Key Features</h4>
+          <ul class="dialog-features">
+            <li><strong>Ausbildung Catalog:</strong> Search details, requirements, and stipends for Nursing, IT, Bakery,
+              Logsitics, and Mechatronics.</li>
+            <li><strong>Neon German Vocabulary:</strong> Practice 1000+ A1 level German sentences using beautiful 3D
+              perspective cards.</li>
+            <li><strong>Native Pronunciation:</strong> Text-to-Speech (TTS) engine support to listen and repeat words.
+            </li>
+            <li><strong>Progress Tracking:</strong> Automated dashboard marking learned words.</li>
+            <li><strong>Offline Learning:</strong> Fully operational without network access.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Tech Stack</h4>
+          <div class="project-tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            <span class="tag">TTS (Text to Speech)</span>
+            <span class="tag">Lottie Animations</span>
+            <span class="tag">3D Transforms</span>
+          </div>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.german.learning.german_learning" target="_blank"
+          class="btn btn-primary">
+          Download on Google Play <i class="ri-google-play-line"></i>
+        </a>
+        <button class="btn btn-secondary" data-close-dialog="dialog-indeutsch">Close Details</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dialog 6: Monthly Payments -->
+  <dialog id="dialog-monthlypayments" class="glass">
+    <div class="dialog-content">
+      <button class="dialog-close" data-close-dialog="dialog-monthlypayments" aria-label="Close details dialog">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="dialog-header">
+        <div class="dialog-app-icon"
+          style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);">
+          <i class="ri-calendar-todo-fill" style="font-size: 3rem; color: white;"></i>
+        </div>
+        <div class="dialog-header-text">
+          <h3>Monthly Payments</h3>
+          <span class="project-category">Featured / In-Development</span>
+        </div>
+      </div>
+      <div class="dialog-body">
+        <div>
+          <h4>Overview</h4>
+          <p>
+            A robust, user-friendly expense sharing and subscription organizer app built in Flutter. Ideal for managing
+            household bills, shared rents, subscription memberships, and tracking payout summaries.
+          </p>
+        </div>
+        <div>
+          <h4>Key Features</h4>
+          <ul class="dialog-features">
+            <li><strong>Subscription Tracker:</strong> Record recurring payments, due intervals, and billing cycles.
+            </li>
+            <li><strong>Member Share Ledger:</strong> Assign splits to family or flat members, tracking individual
+              payments.</li>
+            <li><strong>Automated Notifications:</strong> Native notifications alerting users prior to billing due
+              dates.</li>
+            <li><strong>PDF Report Exporter:</strong> Compile and export payment histories or transaction ledgers to
+              PDF.</li>
+            <li><strong>Ad-Service Integration:</strong> Non-intrusive AdMob banner ads.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Tech Stack</h4>
+          <div class="project-tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            <span class="tag">Local Notification SDK</span>
+            <span class="tag">PDF Generation Lib</span>
+            <span class="tag">AdMob Ads SDK</span>
+          </div>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn btn-primary hire-me-btn" data-close-dialog="dialog-monthlypayments">
+          Inquire About This Project <i class="ri-message-3-line"></i>
+        </button>
+        <button class="btn btn-secondary" data-close-dialog="dialog-monthlypayments">Close Details</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dialog 7: Ethereum Bank -->
+  <dialog id="dialog-ethbank" class="glass">
+    <div class="dialog-content">
+      <button class="dialog-close" data-close-dialog="dialog-ethbank" aria-label="Close details dialog">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="dialog-header">
+        <div class="dialog-app-icon"
+          style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);">
+          <i class="ri-bank-line" style="font-size: 3rem; color: white;"></i>
+        </div>
+        <div class="dialog-header-text">
+          <h3>Ethereum Bank</h3>
+          <span class="project-category">Web3 DApp / Live</span>
+        </div>
+      </div>
+      <div class="dialog-body">
+        <div>
+          <h4>Overview</h4>
+          <p>
+            Ethereum Bank is a decentralized financial application (DApp) that interfaces directly with a smart contract deployed on the Ethereum blockchain. It showcases secure and transparent deposit, withdrawal, and transfer workflows.
+          </p>
+        </div>
+        <div>
+          <h4>Key Features</h4>
+          <ul class="dialog-features">
+            <li><strong>Smart Contract Integration:</strong> Direct interactions with Solidity smart contracts using Ethers.js.</li>
+            <li><strong>MetaMask Authentication:</strong> Prompts wallet authorization, displays user addresses, and tracks current balances.</li>
+            <li><strong>Secure Ledger Operations:</strong> Non-custodial interactions allowing deposits, transfers, and withdrawals.</li>
+            <li><strong>Transaction Feeds:</strong> Live transaction receipt confirmations displaying gas costs and transaction hashes.</li>
+            <li><strong>Modern Glassmorphic UI:</strong> Premium responsive front-end designed with dynamic transitions and dark aesthetics.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Tech Stack</h4>
+          <div class="project-tags">
+            <span class="tag">HTML5 / CSS3</span>
+            <span class="tag">JavaScript (ES6+)</span>
+            <span class="tag">Ethers.js</span>
+            <span class="tag">Solidity (Smart Contract)</span>
+            <span class="tag">MetaMask / Web3 Provider</span>
+          </div>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn btn-primary hire-me-btn" data-close-dialog="dialog-ethbank">
+          Inquire About Web3 Work <i class="ri-message-3-line"></i>
+        </button>
+        <button class="btn btn-secondary" data-close-dialog="dialog-ethbank">Close Details</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dialog 8: Paint Canvas Application -->
+  <dialog id="dialog-paintapp" class="glass">
+    <div class="dialog-content">
+      <button class="dialog-close" data-close-dialog="dialog-paintapp" aria-label="Close details dialog">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="dialog-header">
+        <div class="dialog-app-icon"
+          style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #f43f5e 0%, var(--secondary) 100%);">
+          <i class="ri-brush-line" style="font-size: 3rem; color: white;"></i>
+        </div>
+        <div class="dialog-header-text">
+          <h3>Paint Application</h3>
+          <span class="project-category">Web Project / Live</span>
+        </div>
+      </div>
+      <div class="dialog-body">
+        <div>
+          <h4>Overview</h4>
+          <p>
+            An interactive painting and sketching application built on the HTML5 Canvas API. Designed for smooth, delay-free vector drawing, canvas editing, and high-quality local image exports.
+          </p>
+        </div>
+        <div>
+          <h4>Key Features</h4>
+          <ul class="dialog-features">
+            <li><strong>Interactive Sketchpad:</strong> Real-time vector rendering engine supporting brush strokes, path fills, and shapes.</li>
+            <li><strong>Drawing Customizer:</strong> Brush size sliders, fill bucket tools, stroke color wheels, and transparency options.</li>
+            <li><strong>Local State System:</strong> Undo, redo, and clear buttons connected to a canvas state stack to track actions.</li>
+            <li><strong>LocalStorage Auto-Recovery:</strong> Auto-saves sketch progress locally, restoring it automatically on page refresh.</li>
+            <li><strong>PNG Image Exporter:</strong> Compiles and downloads sketches as high-definition PNG image files.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Tech Stack</h4>
+          <div class="project-tags">
+            <span class="tag">HTML5 Canvas API</span>
+            <span class="tag">Vanilla CSS3 styling</span>
+            <span class="tag">Vanilla JavaScript</span>
+            <span class="tag">LocalStorage SDK</span>
+            <span class="tag">Anchor Downloader</span>
+          </div>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn btn-primary hire-me-btn" data-close-dialog="dialog-paintapp">
+          Inquire About Web Work <i class="ri-message-3-line"></i>
+        </button>
+        <button class="btn btn-secondary" data-close-dialog="dialog-paintapp">Close Details</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="scripts.js"></script>
+</body>
+
+</html>
